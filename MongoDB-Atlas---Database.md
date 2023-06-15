@@ -37,6 +37,10 @@
 
 ![credencias](https://github.com/perseul/node-api/assets/53841377/e6b97893-e69c-494f-90a6-085631867b82)
 
+# Coleções de dados (collections)
 
+* Após ter seu banco criado e com os dados adicionados podemos consultar os registros clicando em "Browse Collections"
+![collection1](https://github.com/perseul/node-api/assets/53841377/4f293604-09cc-4faf-8327-c1e0e0c78b20)
 
-
+* No exemplo abaixo estou listando as coleções criadas pela nossa api, ela irá gerar coleção de produtos e pedidos, enfim nessa aba podemos monitorar os dados gerados. (Irei adicionar a seção da wiki sobre Insomnia e como manipular os dados atráves de requests http em nossa api)
+![registros](https://github.com/perseul/node-api/assets/53841377/e6f0c6a7-10f7-4b98-b300-1909f0fbfc32)
