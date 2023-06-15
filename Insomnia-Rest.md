@@ -1,0 +1,1 @@
+Aqui vai ficar a documentação de como utilizar o Insomnia.
