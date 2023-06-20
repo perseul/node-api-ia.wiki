@@ -7,3 +7,6 @@
 2. _**[Node api wiki](https://github.com/perseul/node-api/wiki/Insomnia-Rest)**_
 
 3. _**[Insomnia rest wiki](https://github.com/perseul/node-api/wiki/Insomnia-Rest)**_
+
+4. _**[akaitem-ia "frontend"](https://github.com/perseul/node-api/wiki/Akaitem-ia-(frontend))**_
+
