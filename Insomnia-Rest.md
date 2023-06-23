@@ -1,10 +1,10 @@
-# Instalando o Insomnia REST
+# Instalando o Insomnia REST (Download Insomnia)
 
 1. _**Primeiro passo para utilizar o insomnia rest é fazer o download na pagina oficial https://insomnia.rest/download e instalar o arquivo .exe**_
 
 ![insomnia down](https://github.com/perseul/node-api/assets/53841377/603c2fa9-8343-48f9-9abf-e5e17ff6e6fc)
 
-# Requests HTTP
+# Criando requisições http (Create requests)
 
 1. _**Para realizar os requests devemos estar com a nossa api desenvolvida conectada e escutando a porta 3001:**_
 
@@ -22,7 +22,7 @@
 
 ![estrutura](https://github.com/perseul/node-api/assets/53841377/e8fd4e34-9d45-44ab-84fa-0df9f7e2ce9a)
 
-# Configurando requests
+# Configurando requests (Request config)
 
 1. _**Para configurarmos os requests devemos adicionar o URL do request e também o body com o json, porém o body só vai precisar ser informado para o post e o update de produtos**_
 
