@@ -1,6 +1,6 @@
 # Instalando o Insomnia REST (Download Insomnia)
 
-1. _**Primeiro passo para utilizar o insomnia rest é fazer o download na pagina oficial https://insomnia.rest/download e instalar o arquivo .exe**_
+1. _**Primeiro passo para utilizar o insomnia rest é fazer o download na pagina oficial https://insomnia.rest/download e instalar o arquivo .exe [node api wiki](https://github.com/perseul/node-api/wiki/Node-api)**_
 
 ![insomnia down](https://github.com/perseul/node-api/assets/53841377/603c2fa9-8343-48f9-9abf-e5e17ff6e6fc)
 
