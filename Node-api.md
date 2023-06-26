@@ -1,5 +1,3 @@
-# _Welcome to the node-api wiki!_
-
 # Conhecendo o projeto
 _**A ia-node-api foi desenvolvida com node e utiliza comandos NPM (node package manager) para a sua execução, o objetivo dessa api é validar e manipular dados com integração ao banco de dados MongoDb, utilizando a biblioteca do Mongoose para realizar a conexão.**_ 
 
