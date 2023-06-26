@@ -6,7 +6,7 @@ _**[MongoDB Atlas wiki](https://github.com/perseul/node-api/wiki/MongoDB-Atlas--
 
 ![Captura de tela_2023-06-15_15-10-40](https://github.com/perseul/node-api/assets/53841377/629c205f-4b15-4198-8621-00cc88209dc7)
 
-_**[Node api wiki](https://github.com/perseul/node-api/wiki/Insomnia-Rest)**_
+_**[Node api wiki](https://github.com/perseul/node-api/wiki/Node-api)**_
 
 ![Captura de tela_2023-06-15_15-00-14](https://github.com/perseul/node-api/assets/53841377/2a1d4bc7-43e9-480e-9312-3eccc8c9e111)
 
