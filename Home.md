@@ -4,7 +4,7 @@
 
 1. _**[MongoDB Atlas wiki](https://github.com/perseul/node-api/wiki/MongoDB-Atlas---Database)**_
 
-2. _**[Node api wiki](https://github.com/perseul/node-api/wiki/Insomnia-Rest)**_
+2. _**[Node api wiki](https://github.com/perseul/node-api/wiki/Node-api)**_
 
 3. _**[Insomnia rest wiki](https://github.com/perseul/node-api/wiki/Insomnia-Rest)**_
 
