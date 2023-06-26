@@ -37,5 +37,5 @@ npm run dev
 
 ![npm run dev](https://github.com/perseul/node-api/assets/53841377/586e7986-adb8-466f-96ff-1f78bf037d00)
 
-* se deu tudo certo você irá ver a mensagem (Conectamos ao MongoDB!) e já conseguir realizar as requisições na porta 3001 via Insomnia: link da wiki criando e configurando as requisições http via Insomnia rest: https://github.com/perseul/node-api/wiki/Insomnia-Rest
+* se deu tudo certo você irá ver a mensagem (Conectamos ao MongoDB!) e já conseguir realizar as requisições na porta 3001 via Insomnia: link da wiki criando e configurando as requisições http via Insomnia rest: https://github.com/perseul/node-api/wiki/Insomnia-Rest , se quiser dar uma olhada no app front end com React que consome os dados dessa api, de uma olhada nesse link: https://github.com/perseul/akaitem
 
