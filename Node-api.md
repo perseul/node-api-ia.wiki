@@ -13,7 +13,7 @@ _**A ia-node-api foi desenvolvida com node e utiliza comandos NPM (node package 
 
 # Iniciando o servidor
 
-1. _**Com o node instalado em sua maquina e o repo podemos partir para inicializar o nosso server, o primeiro passo é ter a pasta node_modules, digite o seguinte comando para instalar as dependencias de nosso projeto:**_
+1. _**Com o node instalado em sua maquina e o repo clonado podemos partir para inicializar o nosso server, o primeiro passo é ter a pasta node_modules, digite o seguinte comando para instalar as dependencias de nosso projeto:**_
 ```
 npm install --force
 ```
