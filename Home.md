@@ -1,6 +1,6 @@
 # WIKI
 
-**_aqui você pode encontrar informações sobre as ferramentas e processos utilizados para desenvolver a api, caso queira criar o seu ambiente de desenvolvimento personalizado, apenas lendo esses artigos você irá conseguir:_**
+**_aqui nessa wiki, você pode encontrar o guia com as informações completas para desenvolver um sistema de comercio eletrônico, desde o frontend (react), backend (node), banco de dados (MongoDB Atlas) e o como manipular os dados de nosso banco (Insomnia Rest):_**
 
 1. _**[MongoDB Atlas wiki](https://github.com/perseul/node-api/wiki/MongoDB-Atlas---Database)**_
 
