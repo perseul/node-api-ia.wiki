@@ -1,4 +1,4 @@
-# WIKI
+# WIKI - índice 
 
 **_aqui nessa wiki, você pode encontrar o guia com as informações completas para desenvolver um sistema de comercio eletrônico, desde o frontend (react), backend (node), banco de dados (MongoDB Atlas) e o como manipular os dados de nosso banco (Insomnia Rest):_**
 
