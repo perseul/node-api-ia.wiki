@@ -63,5 +63,7 @@
 
 ![delete1](https://github.com/perseul/node-api/assets/53841377/418ca820-00c2-475a-b17d-af67cea76e55)
 
-
+# Requests com insomnia [repo]
+1. **_Nesse repo voce irá encontrar as coleções de requests no insomnia, se quiser pode clonar e sincronizar no seu workspace_**
+https://github.com/perseul/insomnia-rest
 
