@@ -42,9 +42,10 @@ npm run dev
 # Testes de integração
 Com o server já iniciado e escutando a porta 3001 (mensagem "Conectamos ao mongoDB"), abra uma nova janela de terminal e digite o seguinte comando para executar o arquivo de testes com o mocha:
 ```
-npx mocha ./httpTest
+npx mocha ./tests/httpTest.js
 ```
-![tests](https://github.com/perseul/node-api/assets/53841377/8a0b6348-c9e7-4623-8a2b-143baa879aa3)
+![tests](https://github.com/perseul/node-api/assets/53841377/330e07e0-5487-4de9-9dc9-dd68d1e23330)
+
 
 # Swagger
 Foi adicionado a interface do Swagger para a documentação da API, com o server iniciado pode acessar essa UI no seguinte endpoint em seu navegador:
