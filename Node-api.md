@@ -15,7 +15,7 @@ _**A ia-node-api foi desenvolvida com node e utiliza comandos NPM (node package 
 
 1. _**Com o node instalado em sua maquina e o repo clonado podemos partir para inicializar o nosso server, o primeiro passo é ter a pasta node_modules, digite o seguinte comando para instalar as dependencias de nosso projeto:**_
 ```
-npm install --force
+npm install
 ```
 ![npm install](https://github.com/perseul/node-api/assets/53841377/d783382a-72bf-4d4c-a5fa-a6745f46c5c9)
 
