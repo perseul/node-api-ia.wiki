@@ -47,12 +47,11 @@ npx mocha ./tests/httpTest.js
 ![tests](https://github.com/perseul/node-api/assets/53841377/330e07e0-5487-4de9-9dc9-dd68d1e23330)
 
 
-# Swagger
+# Swagger (OpenAPI)
 Foi adicionado a interface do Swagger para a documentação da API, com o server iniciado pode acessar essa UI no seguinte endpoint em seu navegador:
 ```
 http://localhost:3001/doc
 ```
-![Swagger](https://github.com/perseul/node-api/assets/53841377/de85e1e5-f0c3-4b0a-9111-b340fc01c7ee)
 
-*Irei continuar complementado essa documentação do Swagger, pois podemos adicionar muitas informações com essa ferramenta.
+![s](https://github.com/perseul/node-api/assets/53841377/cee4d3b9-d198-429d-a283-91c314b9253c)
 
