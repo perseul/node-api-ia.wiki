@@ -48,7 +48,7 @@ _aqui podemos realizar o checkout dos produtos, utilizando uma integração com 
 
 1. _**Com o node instalado em sua maquina e o repo clonado podemos partir para inicializar o nosso server, o primeiro passo é ter a pasta node_modules, digite o seguinte comando para instalar as dependencias de nosso projeto:**_
 ```
-npm install --force
+npm install
 ```
 
 * após a execução desse comando no seu CMD você irá se deparar com a seguinte estrutura de pastas e arquivos:
