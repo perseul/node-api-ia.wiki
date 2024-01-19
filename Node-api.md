@@ -24,11 +24,11 @@ npm install
 
 ![node modules destacado](https://github.com/perseul/node-api/assets/53841377/7032f538-5af9-499e-9b72-24929af54b16)
 
-2. _**Antes de iniciar o servidor, de uma checada nas credencias de acesso ao banco (connection string) no arquivo server.js, certifique-se de ter o seu endereço de ip registrado para acessar o banco de dados, caso seu IP não esteja registrado, siga o passo a passo para a criação de uma banco de dados e como obter as credenciais com acesso liberado ao seu IP (wiki create database on MongoDB atlas): https://github.com/perseul/node-api/wiki/MongoDB-Atlas---Database**_
+2. _**Antes de iniciar o servidor, de uma checada nas credencias de acesso ao banco (connection string) no arquivo .env, certifique-se de ter o seu endereço de ip registrado para acessar o banco de dados, caso seu IP não esteja registrado, siga o passo a passo para a criação de uma banco de dados e como obter as credenciais com acesso liberado ao seu IP (wiki create database on MongoDB atlas): https://github.com/perseul/node-api/wiki/MongoDB-Atlas---Database**, o banco de dados que já esta sendo utilizado no código, está liberado para todos os IPS, entao se quiser utilizar de exemplo o meu pode seguir sem alterar o arquivo de variaveis globais_
 
-![connect](https://github.com/perseul/node-api/assets/53841377/1397d285-9439-4840-8d6c-caa9f39c2550)
+![variaveis globais](https://github.com/perseul/node-api-ia/assets/53841377/7d92c401-c173-43a8-a338-c3ac891eeb64)
 
-* substitua os campos com os valores das credenciais obtidas ao criar o banco no MongoDB Atlas.
+* substitua os valores de credenciais obtidas ao criar o banco no MongoDB Atlas se nao for utilizar o meu.
 
 3. _**Agora com as credenciais inseridas corretamente, podemos finalmente iniciar o nosso servidor com o comando:**_
 ```
